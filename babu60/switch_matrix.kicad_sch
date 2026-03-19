@@ -1,0 +1,340 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "8f9bc4a7-fccb-4b9e-a799-41c960c8f220")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 63.5 30.48)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7cc022a4-0bb1-429f-8ef5-bf47b593d5b2")
+		(property "Sheetname" "Key2"
+			(at 63.5 29.7684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "key.kicad_sch"
+			(at 63.5 42.4946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "RO" output
+			(at 76.2 38.1 0)
+			(uuid "316cad01-5310-49eb-a7d7-aa2bf789f003")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RI" input
+			(at 63.5 38.1 180)
+			(uuid "fbe3e72e-768a-449d-9924-bfac90d76e9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CO" output
+			(at 69.85 30.48 90)
+			(uuid "ec6bdfa5-376b-4215-be7b-3e1266c8a720")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CI" input
+			(at 69.85 41.91 270)
+			(uuid "6cc15ae0-9cb3-4259-9a4d-dc906ef98734")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "babu60"
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 44.45 30.48)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ba5b7f04-04fe-4fdf-8212-62938963b920")
+		(property "Sheetname" "Key1"
+			(at 44.45 29.7684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "key.kicad_sch"
+			(at 44.45 42.4946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "RO" output
+			(at 57.15 38.1 0)
+			(uuid "3d1c682f-2cba-420e-a08b-e00254b97c36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RI" input
+			(at 44.45 38.1 180)
+			(uuid "46368646-028d-4474-b1c2-15c46db85ad9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CO" output
+			(at 50.8 30.48 90)
+			(uuid "c53b45e3-499c-4f24-a52c-0e87dadeb170")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CI" input
+			(at 50.8 41.91 270)
+			(uuid "ee620a61-7867-433b-91a6-8c2d127a9ec0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "babu60"
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 82.55 30.48)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f4ccc834-1b70-43cd-aa0b-6cd04f2a78cf")
+		(property "Sheetname" "Key3"
+			(at 82.55 29.7684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "key.kicad_sch"
+			(at 82.55 42.4946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "RO" output
+			(at 95.25 38.1 0)
+			(uuid "df187e7e-14d5-42ad-b09a-ba03c908f6e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RI" input
+			(at 82.55 38.1 180)
+			(uuid "b7be4909-b292-4cf7-b498-9a255080336f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CO" output
+			(at 88.9 30.48 90)
+			(uuid "f7dcb8ed-191a-4885-9c56-f2fd550a38eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CI" input
+			(at 88.9 41.91 270)
+			(uuid "13b0ad24-bf6c-4662-82dd-bdce48145b98")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "babu60"
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 30.48)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "fc20061d-5606-4a25-84e8-d808046fd43d")
+		(property "Sheetname" "Key4"
+			(at 101.6 29.7684 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "key.kicad_sch"
+			(at 101.6 42.4946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+				(hide yes)
+			)
+		)
+		(pin "RO" output
+			(at 114.3 38.1 0)
+			(uuid "03ea950c-c21a-4bc9-b53b-e059a65502d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RI" input
+			(at 101.6 38.1 180)
+			(uuid "c6fe8d3f-e278-4c96-88e6-eba01a478d47")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CO" output
+			(at 107.95 30.48 90)
+			(uuid "b145d749-3e93-48db-8407-e62ff31b992c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CI" input
+			(at 107.95 41.91 270)
+			(uuid "fd12e0c3-fca7-430c-a853-34628d05fc62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "babu60"
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781"
+					(page "7")
+				)
+			)
+		)
+	)
+)

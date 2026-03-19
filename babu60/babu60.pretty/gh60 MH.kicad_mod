@@ -1,0 +1,86 @@
+(footprint "gh60 MH"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Mounting hole positions for gh60 cases")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d52c48f1-543f-4b50-9f7e-8d37814af33f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "gh60 MH"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa54abc1-bbf9-439d-9a49-295ab084ac56")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87efd529-1823-4342-b336-0fa12a14fc64")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "525e7f3b-fa71-493e-9b17-f33dbd893a10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(fp_rect
+		(start 0 0)
+		(end 285.0007 94.59976)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "582d1086-4183-4d74-b15b-f9d9056d35c6")
+	)
+	(pad "" np_thru_hole oval
+		(at 1.46 56.5)
+		(size 10 5)
+		(drill oval 7 2.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1f6328b1-c82e-4a95-b3ef-7b225a9a0d3f")
+	)
+	(pad "" np_thru_hole oval
+		(at 283.5412 56.5)
+		(size 10 5)
+		(drill oval 7 2.5)
+		(layers "*.Cu" "*.Mask")
+		(uuid "ba862260-5d5c-4907-a2e5-5c3db701d5f2")
+	)
+	(embedded_fonts no)
+)
