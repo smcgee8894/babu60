@@ -2202,7 +2202,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "94a32245-9dde-4672-b811-8eb485592989")
-		(property "Reference" "LED"
+		(property "Reference" "LED?"
 			(at 137.16 100.33 0)
 			(effects
 				(font
@@ -2367,6 +2367,10 @@
 					(reference "LED52")
 					(unit 1)
 				)
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/7cc022a4-0bb1-429f-8ef5-bf47b593d5b2"
+					(reference "LED?")
+					(unit 1)
+				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/7d2c59ed-b1cd-43f1-915e-366ec6083908"
 					(reference "LED24")
 					(unit 1)
@@ -2413,6 +2417,10 @@
 				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/ba1c9c15-8719-4964-a077-aeaa331f391c"
 					(reference "LED23")
+					(unit 1)
+				)
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/ba5b7f04-04fe-4fdf-8212-62938963b920"
+					(reference "LED?")
 					(unit 1)
 				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/c022e68d-b479-441c-91cb-71eb8cf6fe49"
@@ -2495,12 +2503,20 @@
 					(reference "LED19")
 					(unit 1)
 				)
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/f4ccc834-1b70-43cd-aa0b-6cd04f2a78cf"
+					(reference "LED?")
+					(unit 1)
+				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/f65640ed-3ad0-48df-8917-fbae54ddbdd6"
 					(reference "LED59")
 					(unit 1)
 				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/f92ca271-063f-4d0f-a53c-ac07da059beb"
 					(reference "LED35")
+					(unit 1)
+				)
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/fc20061d-5606-4a25-84e8-d808046fd43d"
+					(reference "LED?")
 					(unit 1)
 				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/ff3ffb0a-ddb2-43bf-ab39-0d6473314aa3"
@@ -2520,7 +2536,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b43a781a-121a-4a13-b44e-66821d7ffe2d")
-		(property "Reference" "#PWR"
+		(property "Reference" "#PWR?"
 			(at 149.86 130.81 0)
 			(effects
 				(font
@@ -2677,6 +2693,10 @@
 					(reference "#PWR052")
 					(unit 1)
 				)
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/7cc022a4-0bb1-429f-8ef5-bf47b593d5b2"
+					(reference "#PWR?")
+					(unit 1)
+				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/7d2c59ed-b1cd-43f1-915e-366ec6083908"
 					(reference "#PWR024")
 					(unit 1)
@@ -2723,6 +2743,10 @@
 				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/ba1c9c15-8719-4964-a077-aeaa331f391c"
 					(reference "#PWR023")
+					(unit 1)
+				)
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/ba5b7f04-04fe-4fdf-8212-62938963b920"
+					(reference "#PWR?")
 					(unit 1)
 				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/c022e68d-b479-441c-91cb-71eb8cf6fe49"
@@ -2805,12 +2829,20 @@
 					(reference "#PWR019")
 					(unit 1)
 				)
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/f4ccc834-1b70-43cd-aa0b-6cd04f2a78cf"
+					(reference "#PWR?")
+					(unit 1)
+				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/f65640ed-3ad0-48df-8917-fbae54ddbdd6"
 					(reference "#PWR059")
 					(unit 1)
 				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/f92ca271-063f-4d0f-a53c-ac07da059beb"
 					(reference "#PWR035")
+					(unit 1)
+				)
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/fc20061d-5606-4a25-84e8-d808046fd43d"
+					(reference "#PWR?")
 					(unit 1)
 				)
 				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6/db7768ab-6df1-4d37-92ee-f665277f0781/ff3ffb0a-ddb2-43bf-ab39-0d6473314aa3"

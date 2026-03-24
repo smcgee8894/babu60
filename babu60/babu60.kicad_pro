@@ -644,7 +644,11 @@
     ],
     [
       "763d451a-84ff-47c6-9f2b-901875280c26",
-      "Microcontroller"
+      "Microcontroller Power"
+    ],
+    [
+      "2c5544f6-9e71-4477-ae21-1b3ecf9bcaf9",
+      "Microcontroller IO"
     ],
     [
       "db7768ab-6df1-4d37-92ee-f665277f0781",

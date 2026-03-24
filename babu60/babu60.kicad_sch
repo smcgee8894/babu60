@@ -20,8 +20,8 @@
 		(fill
 			(color 0 0 0 0.0000)
 		)
-		(uuid "763d451a-84ff-47c6-9f2b-901875280c26")
-		(property "Sheetname" "Microcontroller"
+		(uuid "2c5544f6-9e71-4477-ae21-1b3ecf9bcaf9")
+		(property "Sheetname" "Microcontroller IO"
 			(at 76.2 75.4884 0)
 			(effects
 				(font
@@ -30,8 +30,50 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "microcontroller.kicad_sch"
+		(property "Sheetfile" "micro_io.kicad_sch"
 			(at 76.2 114.8846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "babu60"
+				(path "/cc2525cf-a1f0-40be-a5f7-eaa136b2dfa6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 25.4)
+		(size 25.4 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "763d451a-84ff-47c6-9f2b-901875280c26")
+		(property "Sheetname" "Microcontroller Power"
+			(at 127 24.6884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "micro_power.kicad_sch"
+			(at 127 64.0846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
